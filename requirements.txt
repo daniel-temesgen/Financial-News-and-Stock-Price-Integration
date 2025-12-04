@@ -1,0 +1,18 @@
+yfinance
+ta-lib        # or: TA_Lib if on Windows
+pandas-ta     # fallback if TA-Lib install fails
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+wordcloud
+scikit-learn
+nltk
+textblob
+vaderSentiment
+yfinance
+ta-lib
+pynance
+jupyter
+pyarrow
